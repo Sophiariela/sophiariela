@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sophia 👋
 
-<!--
-**Sophiariela/sophiariela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer focused on Python and FastAPI.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Git & GitHub
+- HTML/CSS
+- JavaScript
+
+## Current Goals
+
+- Improve backend architecture skills
+- Build production-ready APIs
+- Learn cloud deployment
+- Study software engineering
+
+## Projects
+
+### Fulô Crochet
+E-commerce website with product catalog and WhatsApp integration.
+
+### N.EXTMODE
+Fashion trend analysis platform powered by AI.
+
+### Portfolio
+Personal website showcasing projects and services In process.
