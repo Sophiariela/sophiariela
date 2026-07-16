@@ -2,30 +2,30 @@
 
 Backend Developer focused on Python and FastAPI.
 
-## Tech Stack
+## Technologies
 
 - Python
 - FastAPI
 - PostgreSQL
-- SQLAlchemy
+- SQL
 - Git & GitHub
-- HTML/CSS
-- JavaScript
+- HTML & CSS
 
-## Current Goals
-
-- Improve backend architecture skills
-- Build production-ready APIs
-- Learn cloud deployment
-- Study software engineering
-
-## Projects
+## Current Projects
 
 ### Fulô Crochet
-E-commerce website with product catalog and WhatsApp integration.
+E-commerce website for a crochet business.
 
-### N.EXTMODE
-Fashion trend analysis platform powered by AI.
+### Nextmode
+AI-powered trend analysis platform.
 
-### Portfolio
-Personal website showcasing projects and services In process.
+## Currently Learning
+
+- Backend Architecture
+- PostgreSQL
+- Software Engineering
+- Cloud Deployment
+
+## Contact
+
+Email: sophiarielaprofissional@gmail.com
